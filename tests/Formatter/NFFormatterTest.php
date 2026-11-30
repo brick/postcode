@@ -21,7 +21,10 @@ class NFFormatterTest extends CountryPostcodeFormatterTest
             ['1', null],
             ['12', null],
             ['123', null],
-            ['1234', '1234'],
+            ['1234', null],
+            ['2898', null],
+            ['2899', '2899'],
+            ['2900', null],
             ['12345', null],
 
             ['A', null],
