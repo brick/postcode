@@ -21,7 +21,11 @@ class GLFormatterTest extends CountryPostcodeFormatterTest
             ['1', null],
             ['12', null],
             ['123', null],
-            ['1234', '1234'],
+            ['1234', null],
+            ['3899', null],
+            ['3900', '3900'],
+            ['3999', '3999'],
+            ['4000', null],
             ['12345', null],
 
             ['A', null],
