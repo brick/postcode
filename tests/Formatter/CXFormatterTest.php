@@ -21,7 +21,10 @@ class CXFormatterTest extends CountryPostcodeFormatterTest
             ['1', null],
             ['12', null],
             ['123', null],
-            ['1234', '1234'],
+            ['1234', null],
+            ['6797', null],
+            ['6798', '6798'],
+            ['6799', null],
             ['12345', null],
             ['123456', null],
 
