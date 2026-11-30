@@ -23,6 +23,12 @@ class ESFormatterTest extends CountryPostcodeFormatterTest
             ['123', null],
             ['1234', null],
             ['12345', '12345'],
+            ['00999', null],
+            ['01001', '01001'],
+            ['28039', '28039'],
+            ['52001', '52001'],
+            ['53000', null],
+            ['99999', null],
             ['123456', null],
 
             ['A', null],
