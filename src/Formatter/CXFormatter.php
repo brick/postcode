@@ -7,24 +7,23 @@ namespace Brick\Postcode\Formatter;
 use Brick\Postcode\CountryPostcodeFormatter;
 use Override;
 
-use function preg_match;
-
 /**
  * Validates and formats postcodes in Christmas Island.
  *
- * Postcodes consist of 4 digits, without separator.
+ * This territory uses a single postcode, 6798.
  *
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
+ * @see https://en.wikipedia.org/wiki/Postcodes_in_Australia#External_territories
  */
 final class CXFormatter implements CountryPostcodeFormatter
 {
     #[Override]
     public function format(string $postcode): ?string
     {
-        if (preg_match('/^[0-9]{4}$/', $postcode) !== 1) {
-            return null;
+        if ($postcode === '6798') {
+            return $postcode;
         }
 
-        return $postcode;
+        return null;
     }
 }
