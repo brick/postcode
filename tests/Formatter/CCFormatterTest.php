@@ -21,7 +21,10 @@ class CCFormatterTest extends CountryPostcodeFormatterTest
             ['1', null],
             ['12', null],
             ['123', null],
-            ['1234', '1234'],
+            ['1234', null],
+            ['6798', null],
+            ['6799', '6799'],
+            ['6800', null],
             ['12345', null],
             ['123456', null],
 
