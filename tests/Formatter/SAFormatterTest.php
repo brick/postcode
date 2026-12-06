@@ -25,7 +25,7 @@ class SAFormatterTest extends CountryPostcodeFormatterTest
             ['123456', null],
             ['1234567', null],
             ['12345678', null],
-            ['123456789', '12345-6789'],
+            ['123456789', null],
             ['1234567890', null],
 
             ['A', null],
