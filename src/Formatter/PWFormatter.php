@@ -14,9 +14,10 @@ use function substr;
 /**
  * Validates and formats postcodes in Palau.
  *
- * U.S. ZIP codes. All locations 96940.
+ * U.S. ZIP codes. All locations 96939 or 96940.
  *
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
+ * @see https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/plwEn.pdf
  */
 final class PWFormatter implements CountryPostcodeFormatter
 {
@@ -37,7 +38,7 @@ final class PWFormatter implements CountryPostcodeFormatter
             return null;
         }
 
-        if ($zip !== '96940') {
+        if ($zip !== '96939' && $zip !== '96940') {
             return null;
         }
 
