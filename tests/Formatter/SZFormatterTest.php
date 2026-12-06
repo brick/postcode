@@ -31,8 +31,12 @@ class SZFormatterTest extends CountryPostcodeFormatterTest
             ['ABCDE', null],
 
             ['A12', null],
-            ['A123', 'A123'],
-            ['B234', 'B234'],
+            ['A123', null],
+            ['B234', null],
+            ['H100', 'H100'],
+            ['L123', 'L123'],
+            ['M123', 'M123'],
+            ['S123', 'S123'],
             ['AB123', null],
             ['A1234', null],
         ];
