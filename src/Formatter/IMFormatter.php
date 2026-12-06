@@ -18,6 +18,7 @@ use function preg_match;
  * - IM99 9AA
  *
  * A stands for a capital letter, 9 stands for a digit.
+ * The district is IM1 to IM9, IM86, IM87 or IM99, and the last two letters never include C, I, K, M, O or V.
  *
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
  * @see https://en.wikipedia.org/wiki/IM_postcode_area
@@ -29,8 +30,8 @@ final class IMFormatter implements CountryPostcodeFormatter
      */
     private const PATTERN
         = '/^'
-        . '(IM[0-9][0-9]?)'
-        . '([0-9][A-Z][A-Z])'
+        . '(IM(?:[1-9]|86|87|99))'
+        . '([0-9][ABD-HJLNP-UW-Z]{2})'
         . '$/';
 
     #[Override]
