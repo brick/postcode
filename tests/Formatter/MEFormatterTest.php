@@ -22,7 +22,11 @@ class MEFormatterTest extends CountryPostcodeFormatterTest
             ['12', null],
             ['123', null],
             ['1234', null],
-            ['12345', '12345'],
+            ['12345', null],
+            ['79999', null],
+            ['80000', '80000'],
+            ['89999', '89999'],
+            ['90000', null],
             ['123456', null],
 
             ['A', null],
