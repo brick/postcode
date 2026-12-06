@@ -14,9 +14,10 @@ use function substr;
 /**
  * Validates and formats postcodes in Taiwan.
  *
- * Acceptable formats are NNN and NNN-NN, N standing for a digit.
+ * Acceptable formats are NNN, NNN-NN and NNN-NNN, N standing for a digit.
  *
- * The first three digits of the postal code are required; the last two digits are optional.
+ * The first three digits of the postal code are required; the last two or three digits are optional.
+ * The 3+3 format was introduced in 2020.
  *
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes_in_Taiwan
@@ -38,6 +39,10 @@ final class TWFormatter implements CountryPostcodeFormatter
 
         if ($length === 5) {
             return substr($postcode, 0, 3) . '-' . substr($postcode, -2);
+        }
+
+        if ($length === 6) {
+            return substr($postcode, 0, 3) . '-' . substr($postcode, -3);
         }
 
         return null;
