@@ -32,6 +32,14 @@ class KZFormatterTest extends CountryPostcodeFormatterTest
             ['ABCD', null],
             ['ABCDE', null],
             ['ABCDEF', null],
+            ['ABCDEFG', null],
+
+            ['Z00Y5M7', 'Z00Y5M7'],
+            ['L16T0H2', 'L16T0H2'],
+            ['M28X5F8', 'M28X5F8'],
+            ['Z0Y5M7', null],
+            ['Z00Y5M78', null],
+            ['100Y5M7', null],
         ];
     }
 
