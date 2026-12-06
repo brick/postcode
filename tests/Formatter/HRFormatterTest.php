@@ -25,6 +25,17 @@ class HRFormatterTest extends CountryPostcodeFormatterTest
             ['12345', '12345'],
             ['123456', null],
 
+            ['AB12345', null],
+            ['HR10000', 'HR-10000'],
+            ['HR21001', 'HR-21001'],
+            ['HX12345', null],
+            ['XR12345', null],
+            ['XHR12345', null],
+            ['HRX12345', null],
+            ['HR1234', null],
+            ['HR123456', null],
+            ['HRHR12345', null],
+
             ['A', null],
             ['AB', null],
             ['ABC', null],
