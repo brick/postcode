@@ -22,7 +22,12 @@ class PEFormatterTest extends CountryPostcodeFormatterTest
             ['12', null],
             ['123', null],
             ['1234', null],
+            ['00123', null],
+            ['01000', '01000'],
             ['12345', '12345'],
+            ['15074', '15074'],
+            ['25999', '25999'],
+            ['26000', null],
             ['123456', null],
 
             ['A', null],
