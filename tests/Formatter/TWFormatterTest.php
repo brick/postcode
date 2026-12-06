@@ -23,7 +23,8 @@ class TWFormatterTest extends CountryPostcodeFormatterTest
             ['123', '123'],
             ['1234', null],
             ['12345', '123-45'],
-            ['123456', null],
+            ['123456', '123-456'],
+            ['1234567', null],
 
             ['A', null],
             ['AB', null],
