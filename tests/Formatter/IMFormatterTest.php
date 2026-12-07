@@ -44,6 +44,12 @@ class IMFormatterTest extends CountryPostcodeFormatterTest
             ['IMABC', null],
 
             ['IM12AB', 'IM1 2AB'],
+            ['IM861AB', 'IM86 1AB'],
+            ['IM991PS', 'IM99 1PS'],
+            ['IM01AB', null],
+            ['IM101AB', null],
+            ['IM12AI', null],
+            ['IM12VA', null],
             ['IM12AB3', null],
             ['IM12ABC', null],
             ['9IM12AB', null],
@@ -66,7 +72,7 @@ class IMFormatterTest extends CountryPostcodeFormatterTest
             ['IMABC1', null],
             ['IMABCD', null],
 
-            ['IM123AB', 'IM12 3AB'],
+            ['IM123AB', null],
             ['IM123AB4', null],
             ['IM123ABC', null],
             ['9IM123AB', null],
