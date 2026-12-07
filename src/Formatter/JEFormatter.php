@@ -12,12 +12,8 @@ use function preg_match;
 /**
  * Validates and formats the postcodes in Jersey.
  *
- * Postcodes can have two different formats:
- *
- * - JE9 9AA
- * - JE99 9AA
- *
- * A stands for a capital letter, 9 stands for a digit.
+ * Postcode format is JE9 9AA, A standing for a capital letter and 9 for a digit.
+ * The district is JE1 to JE5, and the last two letters never include C, I, K, M, O or V.
  *
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
  * @see https://en.wikipedia.org/wiki/JE_postcode_area
@@ -29,8 +25,8 @@ final class JEFormatter implements CountryPostcodeFormatter
      */
     private const PATTERN
         = '/^'
-        . '(JE[0-9][0-9]?)'
-        . '([0-9][A-Z][A-Z])'
+        . '(JE[1-5])'
+        . '([0-9][ABD-HJLNP-UW-Z]{2})'
         . '$/';
 
     #[Override]
