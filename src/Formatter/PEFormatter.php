@@ -17,7 +17,7 @@ use function substr;
  * The first two digits (ranging from 01–25) correspond to the department.
  *
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
- * @see https://en.wikipedia.org/wiki/List_of_postal_codes_in_Peru
+ * @see https://en.wikipedia.org/wiki/Postal_codes_in_Peru
  * @see https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/perEn.pdf
  */
 final class PEFormatter implements CountryPostcodeFormatter
