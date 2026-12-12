@@ -23,7 +23,9 @@ class KHFormatterTest extends CountryPostcodeFormatterTest
             ['123', null],
             ['1234', null],
             ['12345', '12345'],
-            ['123456', null],
+            ['120209', '120209'],
+            ['123456', '123456'],
+            ['1234567', null],
 
             ['A', null],
             ['AB', null],
