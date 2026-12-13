@@ -31,6 +31,16 @@ class MUFormatterTest extends CountryPostcodeFormatterTest
             ['ABCD', null],
             ['ABCDE', null],
             ['ABCDEF', null],
+
+            ['R0000', 'R0000'],
+            ['R5135', 'R5135'],
+            ['A0000', 'A0000'],
+            ['A1234', 'A1234'],
+            ['B1234', null],
+            ['A123', null],
+            ['A12345', null],
+            ['R123', null],
+            ['R12345', null],
         ];
     }
 
