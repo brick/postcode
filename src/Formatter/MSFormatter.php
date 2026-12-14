@@ -21,6 +21,7 @@ use function substr;
  * @see https://en.wikipedia.org/wiki/List_of_postal_codes
  * @see https://en.wikipedia.org/wiki/Postal_codes_in_Montserrat
  * @see https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/msrEn.pdf
+ * @see https://www.gov.ms/wp-content/uploads/2014/02/Postal-Code-Guide-pamphlet.pdf
  */
 final class MSFormatter implements CountryPostcodeFormatter
 {
