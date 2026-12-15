@@ -44,6 +44,11 @@ class JEFormatterTest extends CountryPostcodeFormatterTest
             ['JEABC', null],
 
             ['JE12AB', 'JE1 2AB'],
+            ['JE51AB', 'JE5 1AB'],
+            ['JE01AB', null],
+            ['JE61AB', null],
+            ['JE12CB', null],
+            ['JE12AO', null],
             ['JE12AB3', null],
             ['JE12ABC', null],
             ['9JE12AB', null],
@@ -66,7 +71,7 @@ class JEFormatterTest extends CountryPostcodeFormatterTest
             ['JEABC1', null],
             ['JEABCD', null],
 
-            ['JE123AB', 'JE12 3AB'],
+            ['JE123AB', null],
             ['JE123AB4', null],
             ['JE123ABC', null],
             ['9JE123AB', null],
