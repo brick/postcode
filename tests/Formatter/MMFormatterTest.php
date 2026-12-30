@@ -24,6 +24,8 @@ class MMFormatterTest extends CountryPostcodeFormatterTest
             ['1234', null],
             ['12345', '12345'],
             ['123456', null],
+            ['1118001', '1118001'],
+            ['11180010', null],
 
             ['A', null],
             ['AB', null],
